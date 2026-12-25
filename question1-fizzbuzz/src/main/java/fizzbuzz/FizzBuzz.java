@@ -1,18 +1,24 @@
 package fizzbuzz;
 
+import java.util.StringJoiner;
+
 public class FizzBuzz {
 
     public static String play(int n) {
-        String result = "1";
-        for (int i = 2; i <= n; i++) {
-            if (i % 3 == 0) {
-                result += ",Fizz";
-            } else if (i % 5 == 0) {
-                result += ",Buzz";
-            } else {
-                result += "," + i;
-            }
+        StringJoiner announcements = new StringJoiner(",");
+        for (int i = 1; i <= n; i++) {
+            announcements.add(announce(i));
         }
-        return result;
+        return announcements.toString();
+    }
+
+    private static String announce(int number) {
+        if (number % 3 == 0) {
+            return "Fizz";
+        }
+        if (number % 5 == 0) {
+            return "Buzz";
+        }
+        return String.valueOf(number);
     }
 }
