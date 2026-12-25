@@ -5,6 +5,9 @@ import java.util.StringJoiner;
 public class FizzBuzz {
 
     public static String play(int n) {
+        if (n < 1 || n > 100) {
+            throw new IllegalArgumentException("n must be between 1 and 100, but was " + n);
+        }
         StringJoiner announcements = new StringJoiner(",");
         for (int i = 1; i <= n; i++) {
             announcements.add(announce(i));
