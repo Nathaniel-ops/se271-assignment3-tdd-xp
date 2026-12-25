@@ -2,8 +2,14 @@ package fizzbuzz;
 
 import java.util.StringJoiner;
 
+/** The FizzBuzz game: announces the numbers 1 to n, with Fizz, Buzz or FizzBuzz where the rules apply. */
 public class FizzBuzz {
 
+    /**
+     * @param n the last number to announce, 1 to 100 inclusive
+     * @return the announcements from 1 to n, separated by commas, without spaces or a trailing comma
+     * @throws IllegalArgumentException if n is outside the range
+     */
     public static String play(int n) {
         if (n < 1 || n > 100) {
             throw new IllegalArgumentException("n must be between 1 and 100, but was " + n);
