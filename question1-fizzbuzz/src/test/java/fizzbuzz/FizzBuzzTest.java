@@ -16,4 +16,9 @@ public class FizzBuzzTest {
     public void announcementsAreSeparatedByCommas() {
         assertEquals("1,2", FizzBuzz.play(2));
     }
+
+    @Test
+    public void three_isFizz() {
+        assertEquals("1,2,Fizz", FizzBuzz.play(3));
+    }
 }
