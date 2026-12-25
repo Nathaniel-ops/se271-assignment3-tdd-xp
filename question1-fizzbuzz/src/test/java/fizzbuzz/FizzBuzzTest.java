@@ -21,4 +21,9 @@ public class FizzBuzzTest {
     public void three_isFizz() {
         assertEquals("1,2,Fizz", FizzBuzz.play(3));
     }
+
+    @Test
+    public void five_isBuzz() {
+        assertEquals("1,2,Fizz,4,Buzz", FizzBuzz.play(5));
+    }
 }
