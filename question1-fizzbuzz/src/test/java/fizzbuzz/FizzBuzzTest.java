@@ -31,4 +31,14 @@ public class FizzBuzzTest {
     public void fifteen_isFizzBuzz() {
         assertEquals("1,2,Fizz,4,Buzz,Fizz,7,8,Fizz,Buzz,11,Fizz,13,14,FizzBuzz", FizzBuzz.play(15));
     }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void zero_isRejected() {
+        FizzBuzz.play(0);
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void oneHundredAndOne_isRejected() {
+        FizzBuzz.play(101);
+    }
 }
